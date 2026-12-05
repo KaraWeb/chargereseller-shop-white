@@ -360,7 +360,7 @@
                             <input type="hidden" id="dataIssuer" name="data[issuer]">
 							<input type="hidden" id="dataRedirectToPage" name="data[paymentDetails]" value="true">
                             <input type="hidden" id="dataRedirectToPage" name="data[redirectToPage]" value="true">
-                            <input type="hidden" id="dataRedirectToPage" name="data[scriptVersion]" value="Script-White-5.7">
+                            <input type="hidden" id="dataRedirectToPage" name="data[scriptVersion]" value="Script-White-5.8">
 							<input type="hidden" id="dataRedirectToPage" name="data[firstOutputType]" value="json">
 							<input type="hidden" id="dataRedirectToPage" name="data[secondOutputType]" value="get">
                         </fieldset>
