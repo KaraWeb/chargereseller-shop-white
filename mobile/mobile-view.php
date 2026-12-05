@@ -8,7 +8,7 @@
 	<meta name="keywords" content="<?php echo $config['keywords']; ?>"/>
 	<link type="image/x-icon" rel="icon" href="mobile/css/favicon.ico"/>
 	<link rel="stylesheet" type="text/css" href="mobile/css/jquery.qtip.css"/>
-	<link rel="stylesheet" type="text/css" href="mobile/css/style.css?v=1.1"/>
+	<link rel="stylesheet" type="text/css" href="mobile/css/style.css?v=1.2"/>
 	<link rel="stylesheet" type="text/css" href="mobile/css/sweetalert2.css"/>
 	<title><?php echo $config['title']; ?></title>
 </head>
@@ -19,7 +19,6 @@
 				<li class="nav services TopUp" alt="nav1" data-type="TopUp"><span>شارژ مستقیم</span></li>
 				<li class="nav services PIN" alt="nav2" data-type="PIN"><span>کارت شارژ</span></li>
 				<li class="nav services InternetPackage" alt="nav3" data-type="InternetPackage"><span>بسته اینترنت</span></li>
-				<li class="nav services WiMax" alt="nav3" data-type="WiMax"><span>وایمکس ایرانسل</span></li>
 				<li class="nav services Bill" alt="nav4" data-type="Bill"><span>پرداخت قبض</span></li>
 				<li class="nav services GiftCard" alt="nav5" data-type="GiftCard" ><span>گیفت کارت</span></li>
 				<li class="nav services Antivirus" alt="nav6" data-type="Antivirus"><span>آنتی ویروس</span></li>
@@ -31,7 +30,6 @@
             <li class="nav TopUp" alt="nav1" data-type="TopUp">شارژ مستقیم</li>
             <li class="nav PIN" alt="nav2" data-type="PIN">کارت شارژ</li>
             <li class="nav InternetPackage" alt="nav3" data-type="InternetPackage">بسته اینترنت</li>
-            <li class="nav WiMax" alt="nav3" data-type="WiMax">وایمکس ایرانسل</li>
             <li class="nav Bill" alt="nav4" data-type="Bill">پرداخت قبض</li>
             <li class="nav GiftCard" alt="nav5" data-type="GiftCard">گیفت کارت</li>
             <li class="nav Antivirus" alt="nav6" data-type="Antivirus">آنتی ویروس</li>
@@ -50,17 +48,11 @@
                     <form accept-charset="utf-8" method="post" id="chargeform" action="http://www.chr724.ir/services/EasyCharge/">
                         <fieldset>
                             <div class="charge">
-                                <div class="wimax-picture"></div>
                                 <div class="input text required account">
                                     <input id="dataAccountTemp" class="input-large cellphone" type="text" value="" maxlength="11" name="data[AccountTemp]">
                                 </div>
                                 <div id="AmountTemp" class="input text required amount">
                                     <select id="dataAmountTemp" name="data[AmountTemp]">
-                                        <option value="1000">1000 تومان</option>
-                                        <option value="2000">2000 تومان</option>
-                                        <option value="5000">5000 تومان</option>
-                                        <option value="10000">10000 تومان</option>
-                                        <option value="20000">20000 تومان</option>
                                     </select>
                                 </div>
                                 <div class="input text counter charge-amount">
@@ -87,7 +79,7 @@
                                 </div>
                                 <div class="Magiccharge">
                                     <input type="checkbox" value="1" id="magiccharge" name="data[Magic]">
-                                    <label for="magiccharge">شارژ شگفت انگیز </label> 
+                                    <label for="magiccharge">شارژ شورانگیز </label> 
                                 </div>
                                 <div class="NonCreditMTN">
                                     <input type="checkbox" value="1" id="NonCreditMTN" name="data[NonCreditMTN]">
@@ -391,7 +383,7 @@
 	<script type="text/javascript" src="mobile/js/jquery-2.1.0.min.js"></script>
 	<script type="text/javascript" src="mobile/js/jquery.qtip.min.js"></script>
 	<script type="text/javascript" src="mobile/js/sweetalert2.js"></script>
-	<script type="text/javascript" src="mobile/js/charge.js?v=1.4"></script>
+	<script type="text/javascript" src="mobile/js/charge.js?v=1.5"></script>
     <script type="text/javascript" src="mobile/js/jquery.cookie.js"></script>
 	<script type="text/javascript" src="https://cdn.zarinpal.com/zarinak/v1/checkout.js"></script>
 	<script type="text/javascript">var WebserviceID = <?php echo '"' . $config['webserviceID'] . '"'; ?>;</script>

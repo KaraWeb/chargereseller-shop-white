@@ -622,19 +622,13 @@ div.Magiccharge, div.NonCreditMTN {
 #AmountTopUpMTNTemp {
 	display:none;
 }
-div.container.TopUp form.MTN #AmountTopUpMTNTemp, div.container.WiMax form.WiMax #AmountTopUpMTNTemp {
+div.container.TopUp form.MTN #AmountTopUpMTNTemp, div.container.TopUp form.MCI #AmountTopUpMTNTemp {
 	display:block!important;
 }
-div.container.TopUp form.MTN #AmountTemp, div.container.WiMax form.WiMax #AmountTemp {
+div.container.TopUp form.MTN #AmountTemp, div.container.TopUp form.MCI #AmountTemp {
 	display:none!important;
 }
-div.container.WiMax form.WiMax #AmountTopUpMTNTemp {
-	display:block!important;
-}
-div.container.WiMax form.WiMax #AmountTemp {
-	display:none!important;
-}
-div.container.TopUp form.MTN div.Magiccharge, div.container.TopUp form.MTN div.NonCreditMTN, div.container.TopUp form.RTL div.Magiccharge {
+div.container.TopUp form.MTN div.NonCreditMTN, div.container.TopUp form.RTL div.Magiccharge {
 	display:block!important;
 }
 div.container.PIN div.Magiccharge, div.container.WiMax div.Magiccharge, div.container.PIN div.NonCreditMTN, div.container.WiMax div.NonCreditMTN {
